@@ -1,9 +1,9 @@
-Hambúrguer
-Pão (parte de baixo)
-Alface
-Cebola
-Molho Especial
-Queijo
-Picles
-Hambúrguer
-Pão (parte de cima)
+1. Pão com Gergelim
+2. Hamburguer 
+3. Hamburguer
+4. Alface
+5. Queijo
+6. Molho especial
+7. Cebola
+8. Picles
+9. Pão com Gergelim 
